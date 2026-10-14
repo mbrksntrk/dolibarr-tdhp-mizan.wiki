@@ -2,6 +2,8 @@
 
 **Yazdır F12** düğmesi, ekrandaki filtrelerin aynısıyla A4 dikey bir PDF üretir ve yeni sekmede açar. Bu PDF'i oradan yazdırabilir ya da indirebilirsiniz.
 
+![Örnek PDF mizan (örnek veri)](https://raw.githubusercontent.com/mbrksntrk/dolibarr-tdhp-mizan/main/docs/pdf-ornek.png)
+
 ## Sayfa düzeni
 
 - **Başlık kutusu** her sayfada tekrarlanır:
